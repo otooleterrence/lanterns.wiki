@@ -1,6 +1,6 @@
-9 March 2017 | Terry O'Toole
-
 # Lanterns: a Three project
+
+**9 March 2017 | Terry O'Toole**
 
 Project made during the Stackathon Project in Fullstack Senior Phase
 
