@@ -15,6 +15,7 @@ The most complicated part of getting started with react is making webpack work p
 4. Must install a bunch of babel to get it to load correctly
  - I installed ```npm install --save babel babel-core babel-preset-es2015 babel-preset-react babel-loader babel-preset-stage-2```
  -  I'm not sure what they all do, but I should research
+ - [see this site](https://www.twilio.com/blog/2015/08/setting-up-react-for-es6-with-webpack-and-babel-2.html)
 
 Next I need to decide If I want to use three-react or vanilla three.js. I fear that react-three won't allow me to do as much as vanilla three, but It could be better for injecting into my site.
 
@@ -31,3 +32,5 @@ Next I need to decide If I want to use three-react or vanilla three.js. I fear t
 - jpg maker, think Paper or something.
  - just did some cursory digging and it seems that I'll be able to use Paper.js, it seems to generally use vectors, and has a rasterize() function to send back a 72 dpi image, which is exactly what I need.
  - the difficult part will be learning and setting it up.
+
+Note: react can be injected directly into the body, no need for a container div if you don't want one.
