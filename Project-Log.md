@@ -1,8 +1,19 @@
 ### 9 March
-- writing this after I got the third commit up, getting the webpack to run correctly
+- starting this after I got the third commit up, running the webpack correctly
 
-I had up and running a div for the app with a three example scene running successfully. I tried to change the dimensions of the div from the size of the window to the size of the div but got bizarre deformations. Tried to get the width and height of the div but it's not simple to get it from the backend, the sizes aren't stored on the element objects of the DOM, so unless you calculate dimensions and feed them into both it's very difficult to figure out the dimensions in real time.
+I had up and running a div for the app with a three example scene rendering successfully. I tried to change the dimensions of the div from the size of the window to the size of the div but got bizarre deformations. Tried to get the width and height of the div but it's not simple to get it from the code, the sizes aren't stored on the element objects of the DOM, so unless you calculate dimensions and feed them into both the CSS and the renderer it's very difficult to figure out the dimensions in real time.
 
-I want the different components of the app to appear and replace each other in specific ways and I need more experience with react since it's still a bit over my head.
+Overall, I don't think this project really needs react, it's very small overall. But I want the different components of the app to appear and replace each other in specific ways, the need to be modularized in a certain sense, but This could probably be mocked up using pretty vanilla html and css. However, part of what I'm trying to get better at here is react and I could use more practice with it.
 
-the most complicated part of getting started with react is making webpack work properly. Since all front end files need to be bundled into one for the client, we need webpack set up properly to even begin plugging react components together.
+I really don't need redux, there are not a lot of moving pieces, theoretically. I'll need to be using state and i'll need to figure out how to get things from the server in the version I want.
+
+The most complicated part of getting started with react is making webpack work properly. Since all front end files need to be bundled into one for the client, we need webpack set up properly to even begin plugging react components together. I got a bunch of errors and needed to keep installing a bunch of node modules to get it to compile correctly.
+
+1. The webpack needs to be installed and configured
+2. Config file say the input and output files at the most basic
+3. It won't know how to work with JSX in React components
+4. Must install a bunch of babel to get it to load correctly
+ - I installed ```npm install --save babel babel-core babel-preset-es2015 babel-preset-react babel-loader babel-preset-stage-2```
+ -  I'm not sure what they all do, but I should research
+
+Next I need to decide If I want to use three-react or vanilla three.js.
