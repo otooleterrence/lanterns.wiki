@@ -21,8 +21,8 @@ Next I need to decide If I want to use three-react or vanilla three.js. I fear t
 
 ### 10 March
 **Stuff for today**
-- I don't know why my favicon is still the favicon from the auther project. I want to change it thoughbut it's not changing correctly with my stack over flow stuff.
-- decide on three v. three-react
+- I don't know why my favicon is still the favicon from the auther project. I want to change it though but it's not changing correctly with my stack over flow stuff.
+- decide on three v. (three-react)[https://github.com/Izzimach/react-three]
   - can I get three to do what I want it to do? do I need to use three react with my webpack setup? it is unclear right now
 - figure out the generalized jpg maker
 - get a scene running, get FPC and controls running
