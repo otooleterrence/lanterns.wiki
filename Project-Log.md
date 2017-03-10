@@ -36,3 +36,6 @@ Next I need to decide If I want to use three-react or vanilla three.js. I fear t
 ## Working Notes: 
 - react can be injected directly into the body, no need for a container div if you don't want one.
 - you can do simple source maps for webpack by inserting the line ```devtool: 'source-map',``` into the config file. it's slower but this is a very small app size isn't a huge issue.
+- three is not modular in an es6/bundle-friendly way. So I think I'll need to load three.min as a global object in the html and then use it in my own 
+- I'm going to use vanilla Three for now. i don't feel like implementing react framework for this.
+- I should look up how to use script tags inside of react, to include the three files only when on a certain component.
