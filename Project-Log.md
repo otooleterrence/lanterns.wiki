@@ -16,4 +16,15 @@ The most complicated part of getting started with react is making webpack work p
  - I installed ```npm install --save babel babel-core babel-preset-es2015 babel-preset-react babel-loader babel-preset-stage-2```
  -  I'm not sure what they all do, but I should research
 
-Next I need to decide If I want to use three-react or vanilla three.js.
+Next I need to decide If I want to use three-react or vanilla three.js. I fear that react-three won't allow me to do as much as vanilla three, but It could be better for injecting into my site.
+
+### 10 March
+**Stuff for today**
+- I don't know why my favicon is still the favicon from the auther project. I want to change it thoughbut it's not changing correctly with my stack over flow stuff.
+- decide on three v. three-react
+  - can I get three to do what I want it to do? do I need to use three react with my webpack setup? it is unclear right now
+- figure out the generalized jpg maker
+- get a scene running, get FPC and controls running
+- work on splash screen interface/component
+- what is my visual styling like?
+  - fonts and colors
