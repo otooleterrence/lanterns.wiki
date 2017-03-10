@@ -1,7 +1,7 @@
-### 9 March
+# 9 March
 - starting this after I got the third commit up, running the webpack correctly
 
-I had up and running a div for the app with a three example scene rendering successfully. I tried to change the dimensions of the div from the size of the window to the size of the div but got bizarre deformations. Tried to get the width and height of the div but it's not simple to get it from the code, the sizes aren't stored on the element objects of the DOM, so unless you calculate dimensions and feed them into both the CSS and the renderer it's very difficult to figure out the dimensions in real time.
+I had up and running a div for the app with a three [example scene](http://jsfiddle.net/hfj7gm6t/) rendering successfully. I tried to change the dimensions of the div from the size of the window to the size of the div but got bizarre deformations. Tried to get the width and height of the div but it's not simple to get it from the code, the sizes aren't stored on the element objects of the DOM, so unless you calculate dimensions and feed them into both the CSS and the renderer it's very difficult to figure out the dimensions in real time.
 
 Overall, I don't think this project really needs react, it's very small overall. But I want the different components of the app to appear and replace each other in specific ways, the need to be modularized in a certain sense, but This could probably be mocked up using pretty vanilla html and css. However, part of what I'm trying to get better at here is react and I could use more practice with it.
 
@@ -19,7 +19,7 @@ The most complicated part of getting started with react is making webpack work p
 
 Next I need to decide If I want to use three-react or vanilla three.js. I fear that react-three won't allow me to do as much as vanilla three, but It could be better for injecting into my site.
 
-### 10 March
+# 10 March
 **Stuff for today**
 - I don't know why my favicon is still the favicon from the auther project. I want to change it though but it's not changing correctly with my stack over flow stuff.
 - decide on three v. [three-react](https://github.com/Izzimach/react-three)
@@ -33,4 +33,6 @@ Next I need to decide If I want to use three-react or vanilla three.js. I fear t
  - just did some cursory digging and it seems that I'll be able to use Paper.js, it seems to generally use vectors, and has a rasterize() function to send back a 72 dpi image, which is exactly what I need.
  - the difficult part will be learning and setting it up.
 
-Note: react can be injected directly into the body, no need for a container div if you don't want one.
+## Working Notes: 
+- react can be injected directly into the body, no need for a container div if you don't want one.
+- you can do simple source maps for webpack by inserting the line ```devtool: 'source-map',``` into the config file. it's slower but this is a very small app size isn't a huge issue.
