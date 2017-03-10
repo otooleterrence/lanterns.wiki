@@ -28,3 +28,4 @@ Next I need to decide If I want to use three-react or vanilla three.js. I fear t
 - work on splash screen interface/component
 - what is my visual styling like?
   - fonts and colors
+- jpg maker, think Paper or something.
