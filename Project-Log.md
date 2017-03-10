@@ -29,3 +29,5 @@ Next I need to decide If I want to use three-react or vanilla three.js. I fear t
 - what is my visual styling like?
   - fonts and colors
 - jpg maker, think Paper or something.
+ - just did some cursory digging and it seems that I'll be able to use Paper.js, it seems to generally use vectors, and has a rasterize() function to send back a 72 dpi image, which is exactly what I need.
+ - the difficult part will be learning and setting it up.
