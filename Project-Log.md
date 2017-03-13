@@ -39,3 +39,6 @@ Next I need to decide If I want to use three-react or vanilla three.js. I fear t
 - three is not modular in an es6/bundle-friendly way. So I think I'll need to load three.min as a global object in the html and then use it in my own 
 - I'm going to use vanilla Three for now. i don't feel like implementing react framework for this.
 - I should look up how to use script tags inside of react, to include the three files only when on a certain component.
+
+# 13 March
+Last night I was up until 2 trying to finish this project. got pretty far and made it to a presentable place. However there is still a bunch more stuff that I want to do with it. I spent a bunch of time trying to get the composers up so that I can have a bloom pass and a film grain pass. I was able to get the render pass to work with the composer but I was unable to get the other two passes to work. I really want to keep trying though 
